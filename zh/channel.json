@@ -1,0 +1,13 @@
+{
+  "title": "DataSci Ocean",
+  "link": "https://datasciocean.com",
+  "language": "zh-TW",
+  "description": "AI 與數據技術像一片深不見底的大洋,每天都有看不完的新進展。面對資訊洪流,你是否也感到焦慮?\n\n啃完一篇 20 頁的論文往往要耗掉大半天;翻開頂尖科技公司的 Engineering Blog,又常被滿紙架構術語擋在門外。好不容易看懂了,才發現很多數字是精挑細選過的「包裝」,實際落地滿是地雷。\n\nDataSci Ocean 想做的,是你在這片深海裡的探照燈。我會替你讀完那些複雜的論文與技術文章,徹底消化後再用好懂的語言拆解:\n\n💡 講清技術本質:不賣弄術語,帶你看懂這個模型或架構到底為了解決什麼痛點。\n💡 說論文沒說的真話:哪些實驗設計有洞?哪些限制被刻意略過?幫你過濾炒作泡沫。\n💡 關注對你的啟發:不只是學術玩具,更關乎工程實踐與落地可能。\n\n節目長度隨主題自然呼吸——有時是 15 分鐘的關鍵輕解讀,有時是近一小時的徹底深潛。\n\n不必再對著複雜的 PDF 孤單發呆。戴上耳機,這一次有人陪你一起下潛。\n\n我是 Johnny。內容改編自我個人的研讀筆記。完整的架構圖、Prompt 範例與程式碼在部落格:https://datasciocean.com/",
+  "author": "DataSci Ocean",
+  "owner_email": "hello@datasciocean.com",
+  "category": "Technology",
+  "type": "episodic",
+  "image": "https://podcast.datasciocean.com/cover-3000.jpg",
+  "feed_url": "https://podcast.datasciocean.com/zh/feed.xml",
+  "generator": "datasciocean-podcast/pipeline/publish_rss.py"
+}
