@@ -206,5 +206,18 @@
     "type": "audio/x-m4a",
     "duration": "00:23:02",
     "episode": 16
+  },
+  {
+    "slug": "ep017-active-saddler",
+    "guid": "b5e03b91-0f78-5269-b1fe-c649d7d8987c",
+    "title": "【ActiveSaddler】AI 該先練哪幾題？用心排好的課表，竟贏不了隨便洗牌",
+    "description_html": "<p>研究者先把每道練習題跑五遍、量好難度，排出「先易後難」的課表，成績卻跟隨便洗牌差不多。ActiveSaddler 是微軟與韓國 POSTECH、KAIST 的論文，處理的是讓一個 AI 自動修改另一個 AI 的指示與工具時，每一輪該挑哪幾題來練：它把錯誤整理成一類一類的症狀，讓 AI 讀完修補歷史後打分，再決定要回頭修舊毛病，還是去跑新題找新問題。在模擬手機助理的測試上，同樣的預算，分數從 55.4% 升到 59.8%；雖然多開了幾個 AI 幫忙判斷，要達到同樣的分數，花費卻不到四分之一。如果你維護過 AI 測試題、整理過 bug 清單或錯題本，這套整理錯誤的方法明天就能用。這集不教你寫程式，也不比較哪個模型最強，不需要讀過論文。</p><p><strong>這集你會知道</strong></p><ul><li>事先量好難度的課表為什麼失靈：被訓練的 AI 每一輪都在變，開工前量的難度很快就過期；固定順序下，看過它錯的題目最後只修好 21.7%，新方法修好一半</li><li>錯題本該怎麼分：照章節太粗、會把還錯著的題藏起來，一題一頁太細、修好又壞掉沒人發現；照「錯誤症狀」分，預算最常花在刀口上</li><li>重跑剛好過關，不等於修好了：讓 AI 讀完修補歷史再打分，分得出運氣好跟真的修好，修好的也留一點機率抽回來複查</li><li>每個補丁貴了四成五到快七成，但在模擬手機助理的測試上，要達到同樣的分數，花費約 298 美元，固定順序要 1,360 美元</li><li>這集沒有做什麼：不教你寫程式，也不比較模型；「把信件直接覆寫成標準格式的修法像在背考古題」以及從表格看出的規律，是主持人的看法；另一個測試只有四十題，重跑驗證也只在一個測試上做</li></ul><p><strong>章節</strong></p><ul><li>1:27 AI 不換模型也能變強？先認識外殼</li><li>4:42 把選題當成拉吃角子老虎機</li><li>8:56 重跑剛好過關，算修好了嗎？</li><li>12:14 該回頭修，還是去找新問題？</li><li>14:22 成績單：用心排好的課表，為什麼贏不了洗牌？</li><li>18:00 多開幾個 AI 排課，反而更省？</li><li>19:12 這篇論文沒說清楚的地方</li><li>21:00 離開論文，明天就能用的三個習慣</li></ul><p><strong>原文</strong></p><p>這集提到的架構圖和實驗數據，用聽的實在沒辦法。完整的筆記我寫在部落格上：</p><p><a href=\"https://datasciocean.com/paper-intro/active-saddler/?utm_source=podcast&amp;utm_medium=shownotes&amp;utm_campaign=ep017-active-saddler&amp;utm_content=blog_zh\">https://datasciocean.com/paper-intro/active-saddler/?utm_source=podcast&amp;utm_medium=shownotes&amp;utm_campaign=ep017-active-saddler&amp;utm_content=blog_zh</a></p>",
+    "link": "https://datasciocean.com/paper-intro/active-saddler/?utm_source=podcast&utm_medium=shownotes&utm_campaign=ep017-active-saddler&utm_content=blog_zh",
+    "pub_date": "Sat, 09 Jan 2027 09:00:00 +0800",
+    "enclosure_url": "https://github.com/johnnyhwu/datasciocean-podcast-feed/releases/download/ep017-zh/ep017-active-saddler-zh.m4a",
+    "length": 22408313,
+    "type": "audio/x-m4a",
+    "duration": "00:23:45",
+    "episode": 17
   }
 ]
