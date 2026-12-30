@@ -1,0 +1,41 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "只換切法，答對題數差了 16 題"
+    },
+    {
+      "startTime": 122,
+      "title": "RAG 答非所問，問題出在哪一步"
+    },
+    {
+      "startTime": 353,
+      "title": "切法工具箱：先整理文件，再準備兩種新切法"
+    },
+    {
+      "startTime": 630,
+      "title": "補救機制：切壞的時候怎麼辦"
+    },
+    {
+      "startTime": 754,
+      "title": "不跑完整 RAG，怎麼替切法打分"
+    },
+    {
+      "startTime": 1043,
+      "title": "系統怎麼替每份文件挑切法"
+    },
+    {
+      "startTime": 1261,
+      "title": "成績單：切得好，答案真的比較準嗎"
+    },
+    {
+      "startTime": 1519,
+      "title": "限制，以及我打的幾個問號"
+    },
+    {
+      "startTime": 1641,
+      "title": "所以，我們到底學到了什麼"
+    }
+  ]
+}

@@ -10,7 +10,43 @@
     "length": 25368165,
     "type": "audio/x-m4a",
     "duration": "00:26:56",
-    "episode": 1
+    "episode": 1,
+    "transcript_url": "https://podcast.datasciocean.com/zh/transcripts/ep001-mem0-zh.vtt",
+    "chapters_url": "https://podcast.datasciocean.com/zh/chapters/ep001-mem0-zh.json",
+    "chapters": [
+      {
+        "start": 0,
+        "title": "複雜的那個版本,輸了"
+      },
+      {
+        "start": 112,
+        "title": "AI Agent 為什麼會忘記事情"
+      },
+      {
+        "start": 221,
+        "title": "「把記憶體開大一點」為什麼治不好"
+      },
+      {
+        "start": 405,
+        "title": "Mem0 怎麼記東西:只有四個動作"
+      },
+      {
+        "start": 706,
+        "title": "加上知識圖譜的那個版本"
+      },
+      {
+        "start": 991,
+        "title": "實驗怎麼測,測出了什麼"
+      },
+      {
+        "start": 1447,
+        "title": "我對這篇論文的幾個意見"
+      },
+      {
+        "start": 1536,
+        "title": "所以,我們到底學到了什麼"
+      }
+    ]
   },
   {
     "slug": "ep002-jev-overview",
@@ -23,7 +59,51 @@
     "length": 33821698,
     "type": "audio/x-m4a",
     "duration": "00:35:52",
-    "episode": 2
+    "episode": 2,
+    "transcript_url": "https://podcast.datasciocean.com/zh/transcripts/ep002-jev-overview-zh.vtt",
+    "chapters_url": "https://podcast.datasciocean.com/zh/chapters/ep002-jev-overview-zh.json",
+    "chapters": [
+      {
+        "start": 0,
+        "title": "又一個號稱超越 GPT 的神話？"
+      },
+      {
+        "start": 121,
+        "title": "這家新創想補的,是哪一塊沒人補上的空隙"
+      },
+      {
+        "start": 265,
+        "title": "TypeSafe AI是誰:創辦人的背景要分層看"
+      },
+      {
+        "start": 370,
+        "title": "所謂一次forward pass,到底是什麼意思"
+      },
+      {
+        "start": 600,
+        "title": "從RLHF到RLCD:機率為什麼需要另外訓練校準"
+      },
+      {
+        "start": 1032,
+        "title": "193.6倍是怎麼算出來的"
+      },
+      {
+        "start": 1258,
+        "title": "第三方獨立測試,真正的倍數落在哪裡"
+      },
+      {
+        "start": 1480,
+        "title": "什麼任務適合交給Jev,什麼絕對不要"
+      },
+      {
+        "start": 1809,
+        "title": "行銷包裝 vs 技術本質:三個被放大的地方"
+      },
+      {
+        "start": 1967,
+        "title": "這集脫離Jev也用得上的判斷框架"
+      }
+    ]
   },
   {
     "slug": "ep003-wikiskill",
@@ -36,7 +116,51 @@
     "length": 29336684,
     "type": "audio/x-m4a",
     "duration": "00:31:09",
-    "episode": 3
+    "episode": 3,
+    "transcript_url": "https://podcast.datasciocean.com/zh/transcripts/ep003-wikiskill-zh.vtt",
+    "chapters_url": "https://podcast.datasciocean.com/zh/chapters/ep003-wikiskill-zh.json",
+    "chapters": [
+      {
+        "start": 0,
+        "title": "AI 老是重複犯錯？"
+      },
+      {
+        "start": 134,
+        "title": "為什麼 AI 改了好幾輪，卻一直學不到教訓"
+      },
+      {
+        "start": 282,
+        "title": "失敗筆記怎麼運作：誰做事、誰整理、誰改手冊"
+      },
+      {
+        "start": 593,
+        "title": "一個 AI 卡在「拿起、檢查、放回」的迴圈，怎麼靠筆記脫身"
+      },
+      {
+        "start": 732,
+        "title": "加了筆記，成績進步多少？小模型也能打贏大模型"
+      },
+      {
+        "start": 1008,
+        "title": "一個 AI 學到的手冊，換另一個 AI 用會更好還是更糟"
+      },
+      {
+        "start": 1226,
+        "title": "同一本筆記，為什麼給改手冊的 AI 有用、給做事的 AI 卻變差"
+      },
+      {
+        "start": 1428,
+        "title": "研究最想證明的那件事，其實沒被證明"
+      },
+      {
+        "start": 1614,
+        "title": "這套做法比較省成本嗎？"
+      },
+      {
+        "start": 1712,
+        "title": "聽完之後，我帶走哪幾件事"
+      }
+    ]
   },
   {
     "slug": "ep004-skillopt",
@@ -49,7 +173,47 @@
     "length": 26888098,
     "type": "audio/x-m4a",
     "duration": "00:28:33",
-    "episode": 4
+    "episode": 4,
+    "transcript_url": "https://podcast.datasciocean.com/zh/transcripts/ep004-skillopt-zh.vtt",
+    "chapters_url": "https://podcast.datasciocean.com/zh/chapters/ep004-skillopt-zh.json",
+    "chapters": [
+      {
+        "start": 0,
+        "title": "一份文字檔，怎麼被「訓練」出來"
+      },
+      {
+        "start": 115,
+        "title": "AI 自己改提示詞，為什麼越改越糟"
+      },
+      {
+        "start": 277,
+        "title": "把手冊當成可以被訓練的東西"
+      },
+      {
+        "start": 490,
+        "title": "誰說改得好？一場不能作弊的考試"
+      },
+      {
+        "start": 630,
+        "title": "一個訓練步驟裡到底發生什麼事"
+      },
+      {
+        "start": 891,
+        "title": "每次最多改幾處，以及怎麼不忘記舊教訓"
+      },
+      {
+        "start": 1140,
+        "title": "成績單：實際進步了多少"
+      },
+      {
+        "start": 1428,
+        "title": "它的限制：哪些情況會吃緊"
+      },
+      {
+        "start": 1615,
+        "title": "所以，我們到底學到了什麼"
+      }
+    ]
   },
   {
     "slug": "ep005-adaptive-chunking",
@@ -62,7 +226,47 @@
     "length": 27417003,
     "type": "audio/x-m4a",
     "duration": "00:29:07",
-    "episode": 5
+    "episode": 5,
+    "transcript_url": "https://podcast.datasciocean.com/zh/transcripts/ep005-adaptive-chunking-zh.vtt",
+    "chapters_url": "https://podcast.datasciocean.com/zh/chapters/ep005-adaptive-chunking-zh.json",
+    "chapters": [
+      {
+        "start": 0,
+        "title": "只換切法，答對題數差了 16 題"
+      },
+      {
+        "start": 122,
+        "title": "RAG 答非所問，問題出在哪一步"
+      },
+      {
+        "start": 353,
+        "title": "切法工具箱：先整理文件，再準備兩種新切法"
+      },
+      {
+        "start": 630,
+        "title": "補救機制：切壞的時候怎麼辦"
+      },
+      {
+        "start": 754,
+        "title": "不跑完整 RAG，怎麼替切法打分"
+      },
+      {
+        "start": 1043,
+        "title": "系統怎麼替每份文件挑切法"
+      },
+      {
+        "start": 1261,
+        "title": "成績單：切得好，答案真的比較準嗎"
+      },
+      {
+        "start": 1519,
+        "title": "限制，以及我打的幾個問號"
+      },
+      {
+        "start": 1641,
+        "title": "所以，我們到底學到了什麼"
+      }
+    ]
   },
   {
     "slug": "ep006-prompt-repetition",
@@ -75,7 +279,39 @@
     "length": 21632833,
     "type": "audio/x-m4a",
     "duration": "00:22:59",
-    "episode": 6
+    "episode": 6,
+    "transcript_url": "https://podcast.datasciocean.com/zh/transcripts/ep006-prompt-repetition-zh.vtt",
+    "chapters_url": "https://podcast.datasciocean.com/zh/chapters/ep006-prompt-repetition-zh.json",
+    "chapters": [
+      {
+        "start": 0,
+        "title": "題目貼兩遍，答對率從 21% 變成 97%"
+      },
+      {
+        "start": 124,
+        "title": "模型的盲點：讀題目的時候，它看不到後面"
+      },
+      {
+        "start": 453,
+        "title": "貼兩遍，為什麼就能補上盲點"
+      },
+      {
+        "start": 640,
+        "title": "輸入變兩倍長，為什麼不會變慢"
+      },
+      {
+        "start": 772,
+        "title": "成績單：七十種組合，一場都沒輸"
+      },
+      {
+        "start": 1040,
+        "title": "免費午餐有隱藏價格嗎？我的幾個問號"
+      },
+      {
+        "start": 1260,
+        "title": "所以，我該不該也把問題貼兩遍"
+      }
+    ]
   },
   {
     "slug": "ep007-claude-code",
@@ -88,7 +324,39 @@
     "length": 23273121,
     "type": "audio/x-m4a",
     "duration": "00:24:45",
-    "episode": 7
+    "episode": 7,
+    "transcript_url": "https://podcast.datasciocean.com/zh/transcripts/ep007-claude-code-zh.vtt",
+    "chapters_url": "https://podcast.datasciocean.com/zh/chapters/ep007-claude-code-zh.json",
+    "chapters": [
+      {
+        "start": 0,
+        "title": "一句話交代，它怎麼自己改程式、自己驗證"
+      },
+      {
+        "start": 126,
+        "title": "核心只有一個迴圈"
+      },
+      {
+        "start": 444,
+        "title": "工具為什麼刻意只給幾樣"
+      },
+      {
+        "start": 661,
+        "title": "三種擴充它本事的方式"
+      },
+      {
+        "start": 933,
+        "title": "對話那麼長，它怎麼不會忘記"
+      },
+      {
+        "start": 1170,
+        "title": "它憑什麼敢放手改你的東西"
+      },
+      {
+        "start": 1363,
+        "title": "它的定位，還有我的保留"
+      }
+    ]
   },
   {
     "slug": "ep008-verbalized-sampling",
@@ -101,7 +369,39 @@
     "length": 18523926,
     "type": "audio/x-m4a",
     "duration": "00:19:46",
-    "episode": 8
+    "episode": 8,
+    "transcript_url": "https://podcast.datasciocean.com/zh/transcripts/ep008-verbalized-sampling-zh.vtt",
+    "chapters_url": "https://podcast.datasciocean.com/zh/chapters/ep008-verbalized-sampling-zh.json",
+    "chapters": [
+      {
+        "start": 0,
+        "title": "AI 越調教越沒新意？"
+      },
+      {
+        "start": 126,
+        "title": "為什麼 AI 越調教越沒新意？"
+      },
+      {
+        "start": 282,
+        "title": "是誰把答案磨成一樣的？"
+      },
+      {
+        "start": 509,
+        "title": "只改問法，就能把多樣性叫回來"
+      },
+      {
+        "start": 701,
+        "title": "實驗結果：真的更多樣嗎？"
+      },
+      {
+        "start": 936,
+        "title": "我讀完之後的幾個問號"
+      },
+      {
+        "start": 1093,
+        "title": "所以，我們到底學到了什麼？"
+      }
+    ]
   },
   {
     "slug": "ep009-agentopt",
@@ -114,7 +414,39 @@
     "length": 21611741,
     "type": "audio/x-m4a",
     "duration": "00:23:02",
-    "episode": 9
+    "episode": 9,
+    "transcript_url": "https://podcast.datasciocean.com/zh/transcripts/ep009-agentopt-zh.vtt",
+    "chapters_url": "https://podcast.datasciocean.com/zh/chapters/ep009-agentopt-zh.json",
+    "chapters": [
+      {
+        "start": 0,
+        "title": "幾個 AI 分工合作，讓最強的負責規劃，為什麼答對的反而更少？"
+      },
+      {
+        "start": 141,
+        "title": "為什麼最強的模型不一定最好用？"
+      },
+      {
+        "start": 342,
+        "title": "把挑模型變成一道可以算的題目"
+      },
+      {
+        "start": 468,
+        "title": "不改你的程式，怎麼偷偷換模型？"
+      },
+      {
+        "start": 661,
+        "title": "沒錢全部測完，怎麼找到冠軍？"
+      },
+      {
+        "start": 896,
+        "title": "成績單：最強的模型為什麼拖垮隊伍？"
+      },
+      {
+        "start": 1167,
+        "title": "我讀完之後的幾個問號"
+      }
+    ]
   },
   {
     "slug": "ep010-jevact",
@@ -127,7 +459,43 @@
     "length": 20692903,
     "type": "audio/x-m4a",
     "duration": "00:21:57",
-    "episode": 10
+    "episode": 10,
+    "transcript_url": "https://podcast.datasciocean.com/zh/transcripts/ep010-jevact-zh.vtt",
+    "chapters_url": "https://podcast.datasciocean.com/zh/chapters/ep010-jevact-zh.json",
+    "chapters": [
+      {
+        "start": 0,
+        "title": "你要 AI 客服改最便宜的班機，它改成第二便宜的，為什麼專門把關的檢查也抓不到？"
+      },
+      {
+        "start": 119,
+        "title": "AI 說錯可以改，做錯怎麼辦？"
+      },
+      {
+        "start": 254,
+        "title": "一條規定，拆給程式和小模型分工檢查"
+      },
+      {
+        "start": 455,
+        "title": "裁判要有九成五把握，才會說不"
+      },
+      {
+        "start": 617,
+        "title": "檢查本身寫錯了，怎麼發現？"
+      },
+      {
+        "start": 722,
+        "title": "AI 想轉給真人之前，該問的問過了嗎？"
+      },
+      {
+        "start": 848,
+        "title": "成績變好了，功勞到底是誰的？"
+      },
+      {
+        "start": 1051,
+        "title": "為什麼「最便宜的那班」它抓不到？"
+      }
+    ]
   },
   {
     "slug": "ep011-is-bash-all-you-need",
@@ -140,7 +508,39 @@
     "length": 19051890,
     "type": "audio/x-m4a",
     "duration": "00:20:14",
-    "episode": 11
+    "episode": 11,
+    "transcript_url": "https://podcast.datasciocean.com/zh/transcripts/ep011-is-bash-all-you-need-zh.vtt",
+    "chapters_url": "https://podcast.datasciocean.com/zh/chapters/ep011-is-bash-all-you-need-zh.json",
+    "chapters": [
+      {
+        "start": 0,
+        "title": "讓 AI 自己動手做事，給它一整套專用工具，為什麼分數反而輸給一個打指令的視窗？"
+      },
+      {
+        "start": 126,
+        "title": "給 AI 一雙手：一盒專用工具，還是一個命令列？"
+      },
+      {
+        "start": 289,
+        "title": "怎麼比才公平？順便抓到 AI 在偷看答案"
+      },
+      {
+        "start": 441,
+        "title": "成績單：只給命令列，分數更高還更省"
+      },
+      {
+        "start": 554,
+        "title": "命令列贏在哪？AI 拿它當場寫小程式"
+      },
+      {
+        "start": 746,
+        "title": "多給工具、讓 AI 自己做工具，有比較好嗎？"
+      },
+      {
+        "start": 939,
+        "title": "大勝的數字能信嗎？先問對手是誰做的"
+      }
+    ]
   },
   {
     "slug": "ep012-videojev",
@@ -153,7 +553,43 @@
     "length": 17929752,
     "type": "audio/x-m4a",
     "duration": "00:19:01",
-    "episode": 12
+    "episode": 12,
+    "transcript_url": "https://podcast.datasciocean.com/zh/transcripts/ep012-videojev-zh.vtt",
+    "chapters_url": "https://podcast.datasciocean.com/zh/chapters/ep012-videojev-zh.json",
+    "chapters": [
+      {
+        "start": 0,
+        "title": "兩分半鐘變一秒？"
+      },
+      {
+        "start": 94,
+        "title": "影片 AI 只是要答一個 B，為什麼要想兩分半鐘？"
+      },
+      {
+        "start": 311,
+        "title": "沒有選項的題目怎麼打分？把影片切成一格一格"
+      },
+      {
+        "start": 587,
+        "title": "同一支影片問十題：一題一題來，還是一次全塞？"
+      },
+      {
+        "start": 669,
+        "title": "翻開成績單：一次全塞，反而更準？"
+      },
+      {
+        "start": 763,
+        "title": "快一百倍，到底是跟誰比？"
+      },
+      {
+        "start": 903,
+        "title": "最容易被忽略的前提：題目要一次全部給齊"
+      },
+      {
+        "start": 980,
+        "title": "回到那兩分半鐘：什麼時候不必等 AI 思考？"
+      }
+    ]
   },
   {
     "slug": "ep013-skillorchestra",
@@ -166,7 +602,47 @@
     "length": 22517295,
     "type": "audio/x-m4a",
     "duration": "00:23:54",
-    "episode": 13
+    "episode": 13,
+    "transcript_url": "https://podcast.datasciocean.com/zh/transcripts/ep013-skillorchestra-zh.vtt",
+    "chapters_url": "https://podcast.datasciocean.com/zh/chapters/ep013-skillorchestra-zh.json",
+    "chapters": [
+      {
+        "start": 0,
+        "title": "多個 AI 分工，誰來派？"
+      },
+      {
+        "start": 101,
+        "title": "花大錢訓練的 AI 主管，為什麼只會找最貴的人？"
+      },
+      {
+        "start": 302,
+        "title": "不碰模型參數，只寫一本派工手冊"
+      },
+      {
+        "start": 485,
+        "title": "手冊不是想出來的，是從成敗裡長出來的"
+      },
+      {
+        "start": 667,
+        "title": "一道題進來，主管怎麼翻手冊派工？"
+      },
+      {
+        "start": 828,
+        "title": "規則越細越好？小模型反而被細規則搞糊塗"
+      },
+      {
+        "start": 999,
+        "title": "同一本手冊換個主管讀，還有用嗎？"
+      },
+      {
+        "start": 1097,
+        "title": "又準又省之外，論文沒說清楚的幾件事"
+      },
+      {
+        "start": 1263,
+        "title": "帶得走的判斷：規則要寫給讀得懂的人"
+      }
+    ]
   },
   {
     "slug": "ep014-coding-agents-spend-your-money",
@@ -179,7 +655,51 @@
     "length": 19726361,
     "type": "audio/x-m4a",
     "duration": "00:20:56",
-    "episode": 14
+    "episode": 14,
+    "transcript_url": "https://podcast.datasciocean.com/zh/transcripts/ep014-coding-agents-spend-your-money-zh.vtt",
+    "chapters_url": "https://podcast.datasciocean.com/zh/chapters/ep014-coding-agents-spend-your-money-zh.json",
+    "chapters": [
+      {
+        "start": 0,
+        "title": "錢多半花在重讀對話，不在寫"
+      },
+      {
+        "start": 106,
+        "title": "按下 Enter 之前，你知道要付多少嗎？"
+      },
+      {
+        "start": 295,
+        "title": "最便宜的那一項，為什麼變成帳單的主角？"
+      },
+      {
+        "start": 445,
+        "title": "同一題重跑，帳單能差多少？"
+      },
+      {
+        "start": 514,
+        "title": "花越多，做越好？成績單說不是"
+      },
+      {
+        "start": 590,
+        "title": "人覺得難的題，AI 也覺得難嗎？"
+      },
+      {
+        "start": 646,
+        "title": "每個模型都有自己的花錢性格"
+      },
+      {
+        "start": 763,
+        "title": "叫 AI 先報價，它估得準嗎？"
+      },
+      {
+        "start": 887,
+        "title": "它不只估不準，還總是估太低"
+      },
+      {
+        "start": 1011,
+        "title": "準確報價做不到，那能做什麼？"
+      }
+    ]
   },
   {
     "slug": "ep015-always-on-agents",
@@ -192,7 +712,43 @@
     "length": 24627086,
     "type": "audio/x-m4a",
     "duration": "00:26:07",
-    "episode": 15
+    "episode": 15,
+    "transcript_url": "https://podcast.datasciocean.com/zh/transcripts/ep015-always-on-agents-zh.vtt",
+    "chapters_url": "https://podcast.datasciocean.com/zh/chapters/ep015-always-on-agents-zh.json",
+    "chapters": [
+      {
+        "start": 0,
+        "title": "你只按一次同意，AI 卻退了兩次款"
+      },
+      {
+        "start": 103,
+        "title": "二十四小時在線，其實一直在睡？"
+      },
+      {
+        "start": 382,
+        "title": "一則通知進門，會撞上哪些事故？"
+      },
+      {
+        "start": 585,
+        "title": "AI 做到一半當機，會不會重做一遍？"
+      },
+      {
+        "start": 868,
+        "title": "人類按下同意，為什麼還是退了兩次？"
+      },
+      {
+        "start": 1068,
+        "title": "AI 的記憶會變髒，還不懂得閉嘴"
+      },
+      {
+        "start": 1299,
+        "title": "公司放五百隻代理進內網，怎麼防內鬼？"
+      },
+      {
+        "start": 1448,
+        "title": "能不能放心交給它？問三個問題"
+      }
+    ]
   },
   {
     "slug": "ep016-harness-tax",
@@ -205,7 +761,43 @@
     "length": 21714263,
     "type": "audio/x-m4a",
     "duration": "00:23:02",
-    "episode": 16
+    "episode": 16,
+    "transcript_url": "https://podcast.datasciocean.com/zh/transcripts/ep016-harness-tax-zh.vtt",
+    "chapters_url": "https://podcast.datasciocean.com/zh/chapters/ep016-harness-tax-zh.json",
+    "chapters": [
+      {
+        "start": 0,
+        "title": "同一個 AI 換套寫程式工具，帳單差五倍，解題卻差不多"
+      },
+      {
+        "start": 112,
+        "title": "挑模型吵半天，外面那層殼誰在管？"
+      },
+      {
+        "start": 415,
+        "title": "錢燒在哪？三個黑洞"
+      },
+      {
+        "start": 660,
+        "title": "AI 派出分身，帳單跟著失控"
+      },
+      {
+        "start": 743,
+        "title": "直覺的省錢招，哪些反而更貴？"
+      },
+      {
+        "start": 870,
+        "title": "早點壓縮對話，為什麼反而更貴？"
+      },
+      {
+        "start": 1039,
+        "title": "外殼真正該管的，是模型顧不到的事"
+      },
+      {
+        "start": 1243,
+        "title": "替 AI 加任何東西之前，先問兩個問題"
+      }
+    ]
   },
   {
     "slug": "ep017-active-saddler",
@@ -218,7 +810,47 @@
     "length": 22408313,
     "type": "audio/x-m4a",
     "duration": "00:23:45",
-    "episode": 17
+    "episode": 17,
+    "transcript_url": "https://podcast.datasciocean.com/zh/transcripts/ep017-active-saddler-zh.vtt",
+    "chapters_url": "https://podcast.datasciocean.com/zh/chapters/ep017-active-saddler-zh.json",
+    "chapters": [
+      {
+        "start": 0,
+        "title": "AI 該先練哪幾題？"
+      },
+      {
+        "start": 87,
+        "title": "AI 不換模型也能變強？先認識外殼"
+      },
+      {
+        "start": 282,
+        "title": "把選題當成拉吃角子老虎機"
+      },
+      {
+        "start": 536,
+        "title": "重跑剛好過關，算修好了嗎？"
+      },
+      {
+        "start": 734,
+        "title": "該回頭修，還是去找新問題？"
+      },
+      {
+        "start": 862,
+        "title": "成績單：用心排好的課表，為什麼贏不了洗牌？"
+      },
+      {
+        "start": 1080,
+        "title": "多開幾個 AI 排課，反而更省？"
+      },
+      {
+        "start": 1152,
+        "title": "這篇論文沒說清楚的地方"
+      },
+      {
+        "start": 1260,
+        "title": "離開論文，明天就能用的三個習慣"
+      }
+    ]
   },
   {
     "slug": "ep018-demystifying-agent-skills",
@@ -231,6 +863,34 @@
     "length": 19191364,
     "type": "audio/x-m4a",
     "duration": "00:20:29",
-    "episode": 18
+    "episode": 18,
+    "transcript_url": "https://podcast.datasciocean.com/zh/transcripts/ep018-demystifying-agent-skills-zh.vtt",
+    "chapters_url": "https://podcast.datasciocean.com/zh/chapters/ep018-demystifying-agent-skills-zh.json",
+    "chapters": [
+      {
+        "start": 0,
+        "title": "寫給 AI 的說明書，為什麼有時比沒寫還糟？"
+      },
+      {
+        "start": 89,
+        "title": "同一批經驗，換個寫法差多少？"
+      },
+      {
+        "start": 247,
+        "title": "說明書幫的忙，是補知識還是排步驟？"
+      },
+      {
+        "start": 603,
+        "title": "全用失敗經驗寫的說明書，為什麼比沒有還差？"
+      },
+      {
+        "start": 909,
+        "title": "一百份說明書，AI 翻錯一大堆，為什麼還是做得成？"
+      },
+      {
+        "start": 1056,
+        "title": "明天就能用：給 AI 的指示這樣改"
+      }
+    ]
   }
 ]

@@ -1,0 +1,45 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "又一個號稱超越 GPT 的神話？"
+    },
+    {
+      "startTime": 121,
+      "title": "這家新創想補的,是哪一塊沒人補上的空隙"
+    },
+    {
+      "startTime": 265,
+      "title": "TypeSafe AI是誰:創辦人的背景要分層看"
+    },
+    {
+      "startTime": 370,
+      "title": "所謂一次forward pass,到底是什麼意思"
+    },
+    {
+      "startTime": 600,
+      "title": "從RLHF到RLCD:機率為什麼需要另外訓練校準"
+    },
+    {
+      "startTime": 1032,
+      "title": "193.6倍是怎麼算出來的"
+    },
+    {
+      "startTime": 1258,
+      "title": "第三方獨立測試,真正的倍數落在哪裡"
+    },
+    {
+      "startTime": 1480,
+      "title": "什麼任務適合交給Jev,什麼絕對不要"
+    },
+    {
+      "startTime": 1809,
+      "title": "行銷包裝 vs 技術本質:三個被放大的地方"
+    },
+    {
+      "startTime": 1967,
+      "title": "這集脫離Jev也用得上的判斷框架"
+    }
+  ]
+}

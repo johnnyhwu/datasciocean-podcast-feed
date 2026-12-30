@@ -1,0 +1,41 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "一份文字檔，怎麼被「訓練」出來"
+    },
+    {
+      "startTime": 115,
+      "title": "AI 自己改提示詞，為什麼越改越糟"
+    },
+    {
+      "startTime": 277,
+      "title": "把手冊當成可以被訓練的東西"
+    },
+    {
+      "startTime": 490,
+      "title": "誰說改得好？一場不能作弊的考試"
+    },
+    {
+      "startTime": 630,
+      "title": "一個訓練步驟裡到底發生什麼事"
+    },
+    {
+      "startTime": 891,
+      "title": "每次最多改幾處，以及怎麼不忘記舊教訓"
+    },
+    {
+      "startTime": 1140,
+      "title": "成績單：實際進步了多少"
+    },
+    {
+      "startTime": 1428,
+      "title": "它的限制：哪些情況會吃緊"
+    },
+    {
+      "startTime": 1615,
+      "title": "所以，我們到底學到了什麼"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "複雜的那個版本,輸了"
+    },
+    {
+      "startTime": 112,
+      "title": "AI Agent 為什麼會忘記事情"
+    },
+    {
+      "startTime": 221,
+      "title": "「把記憶體開大一點」為什麼治不好"
+    },
+    {
+      "startTime": 405,
+      "title": "Mem0 怎麼記東西:只有四個動作"
+    },
+    {
+      "startTime": 706,
+      "title": "加上知識圖譜的那個版本"
+    },
+    {
+      "startTime": 991,
+      "title": "實驗怎麼測,測出了什麼"
+    },
+    {
+      "startTime": 1447,
+      "title": "我對這篇論文的幾個意見"
+    },
+    {
+      "startTime": 1536,
+      "title": "所以,我們到底學到了什麼"
+    }
+  ]
+}
