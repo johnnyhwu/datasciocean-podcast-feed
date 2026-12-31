@@ -800,6 +800,47 @@
     ]
   },
   {
+    "slug": "ep019-harness-design-coding-agents",
+    "guid": "024869f1-becf-5b03-b0cc-698a9f16fddc",
+    "title": "【AI 寫程式】為什麼給太多工具反而更貴？拔掉專用功能帳單直接砍半",
+    "description_html": "<p>幫寫程式的 AI 配齊八種專用功能，反而讓最強的模型變慢又變貴；把專用工具全拔掉、只留一個命令列，帳單直接砍半，解題還更準。但同一套做法搬到小模型身上，成績當場腰斬。這集拆解一百七十六組對照實驗，固定底層環境、一次只動一個開關，看懂記憶清理、待辦清單與工具介面怎麼隨模型強弱整個翻轉。適合平常會用 AI 寫程式、或幫團隊挑代理工具的聽眾；不比較市面商用產品誰最強，也不教你寫程式，沒讀過論文就能聽懂。</p><p><strong>這集你會知道</strong></p><ul><li>記憶清理是保命還是加分：記憶空間吃緊時，最強的模型沒開清理直接崩到個位數；哪一種兩段式清理最省錢，哪種花功夫存硬碟的機制幾乎沒人用</li><li>待辦清單為何對弱模型救命、對強模型省錢：同一張清單怎麼一邊拉住弱模型不放棄，一邊幫強模型砍掉改完程式後的反覆檢查、省下三成帳單</li><li>八個專用工具還是只給一個命令列：為何弱模型少了專用工具直接卡死，強模型只靠命令列成本省過半，Mistral 甚至會依任務型態翻轉</li><li>評測不能只看最終通過率：分數持平卻省三成錢的秘密，藏在沒改檔案就放棄的比例與同檔重修次數裡</li><li>這集沒有做什麼：不評比市面商用產品誰最強，也不做程式碼教學；把待辦清單放在輸入尾端省重複算錢，以及純寫程式可先省掉舊紀錄回溯的建議，是額外補充的工程推論，不是論文實測</li></ul><p><strong>章節</strong></p><ul><li>00:00 為什麼給太多工具反而更貴？</li><li>04:21 記憶清理是保命不是加分，哪種清法最省錢</li><li>08:59 待辦清單怎麼對弱模型救命、對強模型省錢</li><li>13:04 八個專用工具還是只給命令列？強弱模型在哪裡翻盤</li><li>17:56 冷靜看這篇論文的盲點，哪些結論不能直接照抄</li><li>20:12 帶回團隊的四條選型清單，換模型前先測什麼</li></ul><p><strong>原文</strong></p><p>這集提到的架構圖和實驗數據，用聽的實在沒辦法。完整的筆記我寫在部落格上：</p><p><a href=\"https://datasciocean.com/paper-intro/harness-design-coding-agents/?utm_source=podcast&amp;utm_medium=shownotes&amp;utm_campaign=ep019-harness-design-coding-agents&amp;utm_content=blog_zh\">https://datasciocean.com/paper-intro/harness-design-coding-agents/?utm_source=podcast&amp;utm_medium=shownotes&amp;utm_campaign=ep019-harness-design-coding-agents&amp;utm_content=blog_zh</a></p>",
+    "link": "https://datasciocean.com/paper-intro/harness-design-coding-agents/?utm_source=podcast&utm_medium=shownotes&utm_campaign=ep019-harness-design-coding-agents&utm_content=blog_zh",
+    "pub_date": "Tue, 05 Jan 2027 09:00:00 +0800",
+    "enclosure_url": "https://github.com/johnnyhwu/datasciocean-podcast-feed/releases/download/ep019-zh/ep019-harness-design-coding-agents-zh.m4a",
+    "length": 22238053,
+    "type": "audio/x-m4a",
+    "duration": "00:23:38",
+    "episode": 19,
+    "transcript_url": "https://podcast.datasciocean.com/zh/transcripts/ep019-harness-design-coding-agents-zh.vtt",
+    "chapters_url": "https://podcast.datasciocean.com/zh/chapters/ep019-harness-design-coding-agents-zh.json",
+    "chapters": [
+      {
+        "start": 0,
+        "title": "為什麼給太多工具反而更貴？"
+      },
+      {
+        "start": 261,
+        "title": "記憶清理是保命不是加分，哪種清法最省錢"
+      },
+      {
+        "start": 539,
+        "title": "待辦清單怎麼對弱模型救命、對強模型省錢"
+      },
+      {
+        "start": 784,
+        "title": "八個專用工具還是只給命令列？強弱模型在哪裡翻盤"
+      },
+      {
+        "start": 1076,
+        "title": "冷靜看這篇論文的盲點，哪些結論不能直接照抄"
+      },
+      {
+        "start": 1212,
+        "title": "帶回團隊的四條選型清單，換模型前先測什麼"
+      }
+    ]
+  },
+  {
     "slug": "ep017-active-saddler",
     "guid": "b5e03b91-0f78-5269-b1fe-c649d7d8987c",
     "title": "【ActiveSaddler】AI 該先練哪幾題？用心排好的課表，竟贏不了隨便洗牌",
