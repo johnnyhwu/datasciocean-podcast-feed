@@ -1,0 +1,25 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "一個寫錯的換行，怎麼讓三個模型崩盤？"
+    },
+    {
+      "startTime": 365,
+      "title": "叫幾次工具才划算？"
+    },
+    {
+      "startTime": 614,
+      "title": "步驟越多，寫程式就贏越多嗎？"
+    },
+    {
+      "startTime": 718,
+      "title": "AI 的考卷到底在考什麼？"
+    },
+    {
+      "startTime": 922,
+      "title": "什麼時候該換？上線前避開三個坑"
+    }
+  ]
+}
